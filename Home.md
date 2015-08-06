@@ -1,7 +1,6 @@
-Dot Run
+#Dot Run
 
 ###Objective
-
 Avoid the big circles
 
 ###Gameplay Mechanics
