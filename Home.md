@@ -1,9 +1,9 @@
 #Dot Run
 
-###Objective
+##Objective
 Avoid the big circles
 
-###Gameplay Mechanics
+##Gameplay Mechanics
 Core loop: Play>Highscore>Play again
 
 Realtime
@@ -12,15 +12,17 @@ Singleplayer
 
 Not social
 
-###Technical
+##Technical
 Controls: Tap and hold
 
 Scenes: Mainscene, gameplay, settings
 
-###Level Design
+##Level Design
 Randomly generated circles of different sizes
 
-###MVP Milestones
-Week 1: Begin coding gameplay
+##MVP Milestones
+###Week 1: Begin coding gameplay
 
-Week 2: Finish coding gameplay, add art assets
+
+
+###Week 2: Finish coding gameplay, add art assets
